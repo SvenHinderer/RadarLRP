@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indoor_positioning"
+version = "1.0"
+description = "RadarLRP: indoor positioning with an active radar and passive reflectors (local reference points)"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+authors = [
+    { name = "Sven Hinderer", email = "sven.hinderer@iss.uni-stuttgart.de" },
+]
+dynamic = ["dependencies"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# the package versions the results were computed with
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }

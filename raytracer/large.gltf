@@ -1,0 +1,275 @@
+{
+    "asset" : {
+        "generator" : "Khronos glTF Blender I/O v1.7.33",
+        "version" : "2.0"
+    },
+    "scene" : 0,
+    "scenes" : [
+        {
+            "name" : "Scene",
+            "nodes" : [
+                0,
+                1,
+                2
+            ]
+        }
+    ],
+    "nodes" : [
+        {
+            "mesh" : 0,
+            "name" : "wall",
+            "scale" : [
+                1,
+                1.25,
+                1
+            ],
+            "translation" : [
+                10,
+                0,
+                -10
+            ]
+        },
+        {
+            "mesh" : 1,
+            "name" : "floor",
+            "translation" : [
+                10,
+                0,
+                -10
+            ]
+        },
+        {
+            "mesh" : 2,
+            "name" : "ceiling",
+            "translation" : [
+                10,
+                5,
+                -10
+            ]
+        }
+    ],
+    "materials" : [
+        {
+            "doubleSided" : true,
+            "name" : "Material_wall.001",
+            "pbrMetallicRoughness" : {
+                "baseColorFactor" : [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1
+                ],
+                "metallicFactor" : 0,
+                "roughnessFactor" : 0.5
+            }
+        },
+        {
+            "doubleSided" : true,
+            "name" : "Material_floor.001",
+            "pbrMetallicRoughness" : {
+                "baseColorFactor" : [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1
+                ],
+                "metallicFactor" : 0,
+                "roughnessFactor" : 0.5
+            }
+        },
+        {
+            "doubleSided" : true,
+            "name" : "Material_ceiling.001",
+            "pbrMetallicRoughness" : {
+                "baseColorFactor" : [
+                    0.800000011920929,
+                    0.800000011920929,
+                    0.800000011920929,
+                    1
+                ],
+                "metallicFactor" : 0,
+                "roughnessFactor" : 0.5
+            }
+        }
+    ],
+    "meshes" : [
+        {
+            "name" : "plane.001",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 0,
+                        "NORMAL" : 1
+                    },
+                    "indices" : 2,
+                    "material" : 0
+                }
+            ]
+        },
+        {
+            "name" : "plane.002",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 3,
+                        "NORMAL" : 4
+                    },
+                    "indices" : 5,
+                    "material" : 1
+                }
+            ]
+        },
+        {
+            "name" : "plane.003",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 6,
+                        "NORMAL" : 7
+                    },
+                    "indices" : 8,
+                    "material" : 2
+                }
+            ]
+        }
+    ],
+    "accessors" : [
+        {
+            "bufferView" : 0,
+            "componentType" : 5126,
+            "count" : 78,
+            "max" : [
+                10.5,
+                4,
+                10.5
+            ],
+            "min" : [
+                -10.5,
+                0,
+                -10.5
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 1,
+            "componentType" : 5126,
+            "count" : 78,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 2,
+            "componentType" : 5123,
+            "count" : 144,
+            "type" : "SCALAR"
+        },
+        {
+            "bufferView" : 3,
+            "componentType" : 5126,
+            "count" : 42,
+            "max" : [
+                10.5,
+                0,
+                10.5
+            ],
+            "min" : [
+                -10.5,
+                -0.5,
+                -10.5
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 4,
+            "componentType" : 5126,
+            "count" : 42,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 5,
+            "componentType" : 5123,
+            "count" : 60,
+            "type" : "SCALAR"
+        },
+        {
+            "bufferView" : 6,
+            "componentType" : 5126,
+            "count" : 42,
+            "max" : [
+                10.5,
+                0.5,
+                10.5
+            ],
+            "min" : [
+                -10.5,
+                0,
+                -10.5
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 7,
+            "componentType" : 5126,
+            "count" : 42,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 8,
+            "componentType" : 5123,
+            "count" : 60,
+            "type" : "SCALAR"
+        }
+    ],
+    "bufferViews" : [
+        {
+            "buffer" : 0,
+            "byteLength" : 936,
+            "byteOffset" : 0
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 936,
+            "byteOffset" : 936
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 288,
+            "byteOffset" : 1872
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 504,
+            "byteOffset" : 2160
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 504,
+            "byteOffset" : 2664
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 120,
+            "byteOffset" : 3168
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 504,
+            "byteOffset" : 3288
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 504,
+            "byteOffset" : 3792
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 120,
+            "byteOffset" : 4296
+        }
+    ],
+    "buffers" : [
+        {
+            "byteLength" : 4416,
+            "uri" : "data:application/octet-stream;base64,AAAowQAAAAAAAChBAAAowQAAAAAAAChBAAAowQAAAAAAAChBAAAgwQAAAAAAACBBAAAgwQAAAAAAACBBAAAgwQAAAAAAACBBAAAoQQAAAAAAAChBAAAoQQAAAAAAAChBAAAoQQAAAAAAAChBAAAgQQAAAAAAACBBAAAgQQAAAAAAACBBAAAgQQAAAAAAACBBAAAoQQAAAAAAACjBAAAoQQAAAAAAACjBAAAoQQAAAAAAACjBAAAoQQAAAAAAACjBAAAgQQAAAAAAACDBAAAgQQAAAAAAACDBAAAgQQAAAAAAACDBAAAowQAAAAAAAAC/AAAowQAAAAAAAAC/AAAowQAAAAAAAAC/AAAgwQAAAAAAAAAAAAAgwQAAAAAAAAAAAAAgwQAAAAAAAAAAAAAAvwAAAAAAACjBAAAAvwAAAAAAACjBAAAAvwAAAAAAACjBAAAAvwAAAAAAACjBAAAAAAAAAAAAACDBAAAAAAAAAAAAACDBAAAAAAAAAAAAACDBAAAAAAAAAAAAACDBAAAAvwAAAAAAAAC/AAAAvwAAAAAAAAC/AAAAvwAAAAAAAAC/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAowQAAgEAAAAC/AAAowQAAgEAAAAC/AAAowQAAgEAAAAC/AAAgwQAAgEAAAAAAAAAgwQAAgEAAAAAAAAAgwQAAgEAAAAAAAAAowQAAgEAAAChBAAAowQAAgEAAAChBAAAowQAAgEAAAChBAAAgwQAAgEAAACBBAAAgwQAAgEAAACBBAAAgwQAAgEAAACBBAAAoQQAAgEAAAChBAAAoQQAAgEAAAChBAAAoQQAAgEAAAChBAAAgQQAAgEAAACBBAAAgQQAAgEAAACBBAAAgQQAAgEAAACBBAAAoQQAAgEAAACjBAAAoQQAAgEAAACjBAAAoQQAAgEAAACjBAAAoQQAAgEAAACjBAAAgQQAAgEAAACDBAAAgQQAAgEAAACDBAAAgQQAAgEAAACDBAAAAvwAAgEAAACjBAAAAvwAAgEAAACjBAAAAvwAAgEAAACjBAAAAvwAAgEAAACjBAAAAAAAAgEAAACDBAAAAAAAAgEAAACDBAAAAAAAAgEAAACDBAAAAAAAAgEAAACDBAAAAvwAAgEAAAAC/AAAAvwAAgEAAAAC/AAAAvwAAgEAAAAC/AAAAAAAAgEAAAAAAAAAAAAAAgEAAAAAAAAAAAAAAgEAAAAAAAACAvwAAAAAAAACAAAAAAAAAgL8AAACAAAAAAAAAAAAAAIA/AAAAAAAAgL8AAACAAAAAAAAAAAAAAIC/AACAPwAAAAAAAACAAAAAAAAAgL8AAACAAAAAAAAAAAAAAIA/AACAPwAAAAAAAACAAACAvwAAAAAAAACAAAAAAAAAgL8AAACAAAAAAAAAAAAAAIC/AAAAAAAAgL8AAACAAAAAAP//f78AAACAAAAAAAAAAAAAAIC/AACAPwAAAAAAAACAAACAvwAAAAAAAACAAAAAAAAAgL8AAACAAAAAAAAAAAAAAIA/AACAvwAAAAAAAACAAAAAAAAAgL8AAACATNgjMwAAAAAAAIC/AAAAAAAAgL8AAACAeImZNAAAAAAAAIA/AACAPwAAAAAAAACAAACAvwAAAADNzMwzAAAAAAAAgL8AAACAAAAAAP//f78AAACAAAAAAAAAAAAAAIC/AAAAAAAAgL8AAACAAAAAAP//f78AAACAAAAAAAAAAAAAAIA/AACAPwAAAAAAAACAAACAvwAAAADNzMwzAAAAAAAAgL8AAACATNgjMwAAAAAAAIC/AAAAAAAAgL8AAACAeImZNAAAAAAAAIA/AACAPwAAAAAAAACAAACAvwAAAAAAAACATNgjMwAAAAAAAIC/AAAAAAAAgD8AAACAeImZNAAAAAAAAIA/AAAAAAAAgD8AAACAAACAPwAAAAAAAACAAACAvwAAAAAAAACAAAAAAAAAAAAAAIA/AAAAAAAAgD8AAACAAAAAAAAAAAAAAIC/AAAAAAAAgD8AAACAAACAPwAAAAAAAACAAAAAAAAAAAAAAIA/AAAAAAAAgD8AAACAAACAPwAAAAAAAACAAACAvwAAAAAAAACAAAAAAAAAAAAAAIC/AAAAAAAAgD8AAACAAAAAAAAAAAAAAIC/AAAAAP//fz8AAACAAAAAAAAAgD8AAACAAACAPwAAAAAAAACAAACAvwAAAAAAAACAAAAAAAAAAAAAAIA/AAAAAAAAgD8AAACAAACAvwAAAADNzMwzAAAAAAAAAAAAAIC/AAAAAP//fz8AAACAAAAAAAAAgD8AAACAAAAAAAAAAAAAAIA/AAAAAP//fz8AAACAAAAAAAAAgD8AAACAAACAPwAAAAAAAACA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"
+        }
+    ]
+}

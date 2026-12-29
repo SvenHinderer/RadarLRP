@@ -1,0 +1,39 @@
+# All run scripts. Copy lines into your own list files, one list per terminal:
+#     bash run_list.sh my_list.txt
+# A script must only be in one running list.
+
+# large room
+main_large_f1_opt
+main_large_f2_opt
+main_large_f2_rand
+
+# medium room
+main_medium_f1_opt
+main_medium_f2_opt
+main_medium_f1_rand
+main_medium_f2_rand
+main_medium_interpol_1
+main_medium_interpol_2
+main_medium_interpol_3
+main_medium_interpol_4
+main_medium_f2_opt_10
+main_medium_f2_opt_12
+main_medium_f2_opt_14
+main_medium_f2_opt_16
+main_medium_f2_opt_18
+
+# small room
+main_small_f1_opt
+main_small_f2_opt
+main_small_f1_rand
+main_small_f2_rand
+main_small_interpol_1
+main_small_interpol_2
+main_small_interpol_3
+main_small_interpol_4
+main_small_rect
+
+# demo replica (short trajectories), one script per bandwidth
+main_demof1_1GHz
+main_demof1_2GHz
+main_demof1_4GHz

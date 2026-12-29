@@ -1,0 +1,49 @@
+% Find the line-of-sight rays from reflectors.
+
+
+function rays_preprocessed = reflector_los_beampattern(model, pos_tx, f, P_T, ...
+    x_list, y_list, z_list)
+
+rx_positions = [x_list; y_list; z_list];
+
+viewer = siteviewer(SceneModel=model);
+
+% isotropic antennas: only the rays are needed here, the antenna gain is
+% applied in reflector_pathloss_beampattern
+tx = txsite("cartesian", ...
+    "Antenna", "isotropic", ...
+    "AntennaPosition", pos_tx, ...
+    'TransmitterFrequency', f, ...
+    'TransmitterPower', P_T);
+
+rxs = rxsite("cartesian", ...
+    "Antenna", "isotropic", ...
+    "AntennaPosition",rx_positions);
+
+pm = propagationModel("raytracing", ...
+    CoordinateSystem="cartesian", ...
+    AngularSeparation=.5, ...
+    MaxNumReflections=0, ...
+    SurfaceMaterial='auto', ...
+    MaxAbsolutePathLoss=150,...
+    MaxRelativePathLoss=Inf, ...
+    MaxNumDiffractions=0, ...
+    Method='sbr');
+rays = raytrace(tx,rxs,pm);
+rays_preprocessed = [];
+i = 1;
+
+for idx = 1:length(rays)
+    if ~isempty(rays{idx})
+        rays_preprocessed{1}(i) = rays{idx};
+        i = i + 1;
+    end
+end
+% No LRP in line of sight: return one cell with an empty list of rays, as the
+% functions that take the rays expect a cell. They then find no LRP for this
+% frame instead of failing.
+if isempty(rays_preprocessed)
+    rays_preprocessed = {[]};
+end
+close(viewer)
+end

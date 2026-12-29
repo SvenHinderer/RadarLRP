@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# large data, results and generated output (not part of the repository, see data/README.md)
+data/raytrace
+data/demo
+data/pso
+plots/output/
+plots/error_cache.pkl
+plots/error_cache.pkl.tmp
+raytracer/logs/
+src/indoor_positioning/placement_opt/*.out
+*.mp4
+data/*.zip
+*.part
+*.asv
+
+# editors
+.idea/
+.vscode/
+.spyproject/
